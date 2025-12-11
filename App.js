@@ -10,18 +10,18 @@ app.use(morgan("dev"));
 
 
 
-//MiddleWare
+MiddleWare
  
-// app.use((req, res) => {
-    // console.log('Request Received');
-    // console.log(req.host);
-    // console.log(req.path);
-    // console.log(req.method);
-    // console.log('\n\n Middileware 1');
+app.use((req, res) => {
+    console.log('Request Received');
+    console.log(req.host);
+    console.log(req.path);
+    console.log(req.method);
+    console.log('\n\n Middileware 1');
 
-    // next();
+    next();
 
-// })
+})
 
 
 
